@@ -7,6 +7,92 @@
     "date": "2026-12-28",
     "channel": "lada",
     "notes": "First VolgaOS release based on Debian 13 with Wayfire and Volga UI.",
-    "packages": ["volga-ui"]
+    "packages": [
+      "volga-ui"
+    ]
+  },
+  {
+    "id": "volga-ui-1.0-beta2",
+    "name": "volga-ui",
+    "version": "1.0-beta2",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-ui"
+    ]
+  },
+  {
+    "id": "vterminal-0.1.0",
+    "name": "vterminal",
+    "version": "0.1.0",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "vterminal"
+    ]
+  },
+  {
+    "id": "volga-files-0.1.0",
+    "name": "volga-files",
+    "version": "0.1.0",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-files"
+    ]
+  },
+  {
+    "id": "volga-settings-0.1.0",
+    "name": "volga-settings",
+    "version": "0.1.0",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-settings"
+    ]
+  },
+  {
+    "id": "volga-monitor-0.1.0",
+    "name": "volga-monitor",
+    "version": "0.1.0",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-monitor"
+    ]
+  },
+  {
+    "id": "volga-notes-0.1.0",
+    "name": "volga-notes",
+    "version": "0.1.0",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-notes"
+    ]
+  },
+  {
+    "id": "volzhskiy-ota-0.1.0",
+    "name": "volzhskiy-ota",
+    "version": "0.1.0",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volzhskiy-ota"
+    ]
   }
 ]

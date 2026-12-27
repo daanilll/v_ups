@@ -1,17 +1,104 @@
-Package: volga-ui
-Version: 1.0-beta1
-Architecture: all
-Maintainer: VolgaOS Project <volgaos@example.org>
-Depends: wayfire, waybar, wofi, swaybg, mako-notifier, brightnessctl, wl-clipboard, fonts-inter, fonts-dejavu-core
-Filename: pool/lada/volga-ui_1.0-beta1_all.deb
-Size: 1481500
-MD5sum: 58871ea2af9eb87d6d16d008b7b83da5
-SHA1: 311e2bbeff9f7366f0f2488d08e69b5bc56d03b6
-SHA256: dd8231bc81460a4479a8f511a809900fd272fff8fad6b32fe3b3f98b824ccc8d
+Package: volga-files
+Version: 0.1.0
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/lada/volga-files_0.1.0_amd64.deb
+Size: 205874
+MD5sum: a009cefc4be5cfb155ed55f270c0bb56
+SHA1: b859b0714e9881f849b9af9f84dc5600afcc93d0
+SHA256: 3b3b167af55c8da28a0f570855e168c2ee922519a50ad5d97003de4c39a844aa
 Section: x11
 Priority: optional
-Homepage: https://github.com/daanilll/v_ups
-Description: Volga UI desktop environment for VolgaOS
- Floating Wayfire desktop with River Glass style, Waybar islands,
- bottom dock, Wofi launcher and four themes.
+Description: volga-files for VolgaOS
+ Native VolgaOS application in Volga Glass style.
+
+Package: volga-monitor
+Version: 0.1.0
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/lada/volga-monitor_0.1.0_amd64.deb
+Size: 205184
+MD5sum: 36c23367fcaecb0e9f5c87f26c90439d
+SHA1: 13619a34cf376d759b3cec161c5e99f9899783be
+SHA256: dc6dd1582b43ede89bba6cb72e37e07f4c51b5616870362c5cfa9321bab238d8
+Section: x11
+Priority: optional
+Description: volga-monitor for VolgaOS
+ Native VolgaOS application in Volga Glass style.
+
+Package: volga-notes
+Version: 0.1.0
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/lada/volga-notes_0.1.0_amd64.deb
+Size: 205792
+MD5sum: 624e1856f31bef014fda9961fec39753
+SHA1: e0b77d49c3c8c72ed7a1079003c7725d11724075
+SHA256: d42e025cc6559f533dbb2c2424266927de06634697600c3ff0606eb907d15509
+Section: x11
+Priority: optional
+Description: volga-notes for VolgaOS
+ Native VolgaOS application in Volga Glass style.
+
+Package: volga-settings
+Version: 0.1.0
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/lada/volga-settings_0.1.0_amd64.deb
+Size: 221982
+MD5sum: cb199cdf0bd9819d4728c8d8a33aeb58
+SHA1: e5ff2974894d9c84fc2ef1994cf32703a7c5828d
+SHA256: 9c6813433e0a845a0d3ad143d2bf9a1a0992668ed69bb564d79818b0764a5f91
+Section: x11
+Priority: optional
+Description: volga-settings for VolgaOS
+ Native VolgaOS application in Volga Glass style.
+
+Package: volga-ui
+Version: 1.0-beta2
+Architecture: all
+Maintainer: VolgaOS Team <volgaos@example.com>
+Filename: pool/lada/volga-ui_1.0-beta2_all.deb
+Size: 2773252
+MD5sum: a60f1f83aeeb754c8e4b22c64e730d40
+SHA1: 2d2ddfd569194a040cc4e7b698dc441cc48ffb82
+SHA256: 0c5840197d8a5b5634324f97bcf47315e291c2c7cbb61b738b2f6218a7982928
+Section: x11
+Priority: optional
+Description: VolgaOS UI resources and configuration
+ Volga Glass themes, configs, Plymouth, wallpapers.
+
+Package: volzhskiy-ota
+Version: 0.1.0
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/lada/volzhskiy-ota_0.1.0_amd64.deb
+Size: 223500
+MD5sum: 0a5985e4571380ad18396d7e61f98164
+SHA1: 4d7bf13e1e28e3f33a2325305ccd9310e41f9222
+SHA256: 0bbe5532d8715d33913fbb4d26d9c8f045c1724cae08bfa2d419f87ed3f963da
+Section: x11
+Priority: optional
+Description: volzhskiy-ota for VolgaOS
+ Native VolgaOS application in Volga Glass style.
+
+Package: vterminal
+Version: 0.1.0
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libadwaita-1-0, libvte-2.91-gtk4-0
+Filename: pool/lada/vterminal_0.1.0_amd64.deb
+Size: 202366
+MD5sum: b710f7d24e77291837bceff24e80ac34
+SHA1: 3cdc51f1a163d819002a35e6bdef2383d33e045a
+SHA256: 1c142e08dba1e2b8ae080560497603db76654c50a1f1b7663d51bf8023689a58
+Section: x11
+Priority: optional
+Description: vterminal for VolgaOS
+ Native VolgaOS application in Volga Glass style.
 
