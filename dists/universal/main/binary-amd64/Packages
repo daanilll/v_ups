@@ -1,0 +1,13 @@
+Package: volga-patch-hello
+Version: 0.1
+Architecture: all
+Maintainer: VolgaOS Project <volgaos@example.org>
+Filename: pool/universal/volga-patch-hello_0.1_all.deb
+Size: 608
+MD5sum: 11bb2e12e5df8699f0936bb521609054
+SHA1: 8e9cf8832abd8d14878c0af611d75c87fc39f384
+SHA256: dc41eb65a0282bc6a678edb13de3ea24b4bcdad27b3b40bd85fffba68a288b06
+Section: utils
+Priority: optional
+Description: Test universal patch for Volzhskiy OTA
+
