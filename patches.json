@@ -1,0 +1,11 @@
+[
+  {
+    "id": "volga-patch-hello",
+    "name": "VolgaOS Hello Patch (test)",
+    "version": "0.1",
+    "channel": "universal",
+    "date": "2026-12-28",
+    "description": "Test patch used to verify Volzhskiy OTA delivery.",
+    "package": "volga-patch-hello"
+  }
+]

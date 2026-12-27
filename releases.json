@@ -1,0 +1,12 @@
+[
+  {
+    "id": "volgaos-1.0-beta-lada",
+    "name": "VolgaOS 1.0 Beta \"Lada\"",
+    "version": "1.0-beta1",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "First VolgaOS release based on Debian 13 with Wayfire and Volga UI.",
+    "packages": ["volga-ui"]
+  }
+]

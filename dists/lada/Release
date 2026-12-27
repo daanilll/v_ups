@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: lada
+Components: main
+Date: Sun, 27 Dec 2026 20:11:47 +0000
+Label: VolgaOS
+Origin: VolgaOS
+Suite: lada
+MD5Sum:
+ 8addf51dde4130260136bbd001ac29df              134 Release
+ c37398b6bcbc2eb238dfe804caa308a2              684 main/binary-amd64/Packages
+ 8f4b6eb6e9e93bc77f5855ec800cfd5e              506 main/binary-amd64/Packages.gz
+SHA1:
+ d10d438b273f8d98e39501b8ab0ef84d23c8aae0              134 Release
+ 565a11a5bfa54350c7c57fba74c8862a171e4218              684 main/binary-amd64/Packages
+ e4fe89e1167b7c3fe5ee5629cccf2e374c06bfb7              506 main/binary-amd64/Packages.gz
+SHA256:
+ bc21400add124b3603a3765fba70cff1541c1eb60dee3ef8d67ba23df35e148e              134 Release
+ 305f2070e3fad048a0df94256bab1c5e6e77a3b8f6873b06d8732e687bb66695              684 main/binary-amd64/Packages
+ 7c1d24274ee7228948b25ca2b5c716362c5c3fe6614c82a2bc9f9feb66f98a93              506 main/binary-amd64/Packages.gz
+SHA512:
+ 2c18ace02594a8f213594708e5afdbac9afbb483a9d72443c5fe876aa7643d3e3ad5d24e59c2abc1dccba80969b987345daf00f0222072347d230356723963ca              134 Release
+ fd8b14d15f0d8ef7ca99c0162f0cf2212b0c8f9e200f3593670d80ade98e0ede74a3f3b8247f8a2aa684571f25093f6de6b73a7a8dab3a7db868f431f902052f              684 main/binary-amd64/Packages
+ 26f4eec58d2572ecb15cac2981c6d93b8f1cc6ef096f14cf8bd4de2f2a66dbffd4ac57f9d95114e232d3adb341e79ba3caefada639de1f663c8769e180f532f0              506 main/binary-amd64/Packages.gz

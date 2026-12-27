@@ -1,0 +1,17 @@
+Package: volga-ui
+Version: 1.0-beta1
+Architecture: all
+Maintainer: VolgaOS Project <volgaos@example.org>
+Depends: wayfire, waybar, wofi, swaybg, mako-notifier, brightnessctl, wl-clipboard, fonts-inter, fonts-dejavu-core
+Filename: pool/lada/volga-ui_1.0-beta1_all.deb
+Size: 1481500
+MD5sum: 58871ea2af9eb87d6d16d008b7b83da5
+SHA1: 311e2bbeff9f7366f0f2488d08e69b5bc56d03b6
+SHA256: dd8231bc81460a4479a8f511a809900fd272fff8fad6b32fe3b3f98b824ccc8d
+Section: x11
+Priority: optional
+Homepage: https://github.com/daanilll/v_ups
+Description: Volga UI desktop environment for VolgaOS
+ Floating Wayfire desktop with River Glass style, Waybar islands,
+ bottom dock, Wofi launcher and four themes.
+

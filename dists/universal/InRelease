@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: universal
+Components: main
+Date: Sun, 27 Dec 2026 20:11:47 +0000
+Label: VolgaOS
+Origin: VolgaOS
+Suite: universal
+MD5Sum:
+ 916aa996614ab2fe86e3c013905cc242              144 Release
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 9e540ea45f64362fc0d77c7c4534a185               29 main/binary-amd64/Packages.gz
+SHA1:
+ e899191e29d6d26378f4e293f4f9a7875b7af2af              144 Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ 3df96b8e26e03a2bfe799b46ffdc2ada9ade597f               29 main/binary-amd64/Packages.gz
+SHA256:
+ 210928d844bd3bdfbc392f6c4ce23838812fde286b2de56c4bc5caf37181c57a              144 Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ e301684bbb300332b6c518be5c96a84dfa26396e176096d5f4b921a8cda90e1e               29 main/binary-amd64/Packages.gz
+SHA512:
+ 0e34218eef6df53cddc495c23d27df1a9e02dd3c1447e43a954e339b1719adbde0866165d66623329ffdbef9a94f5f44c4fd948d556125fdaac67f0abf580258              144 Release
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ aae027dba9522fbc0b5615aed3143ed30f8f7ad956089c96bd71db62942872f0d28c5df961ce59bf91c1e6413f4934b9928ca3403310720656ae270a182f266c               29 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEElpxEib5+hvtGQr6fLeoK6O+32DIFAmsxcR0ACgkQLeoK6O+3
+2DLN+g//dIsTsWRiv9r1lr0/9EpxPJnKaPqk99yqHQNz+BhvA1+YznV2qYYH2Bp7
+hnbJrNkT4gEX/o4qGJE+68+5/qH/lW0xIngOYNROWkmrCLnHHGzeaCk4I7NDyzn3
+rwoxf8+WYwtHJJPcxsUkmh5G3mWyhaU8xC9a5EDUctQcZ9uQC43bO0/CdMCDObYB
+lRjfhnfGqrKvIgorShFWYEDQ1HUnYRFLRcADCkrVmfUv9+8lDgD/Qlo4wpIEZj+B
+H+LteJQr120Y8LfZY+Mj4S05RbDjUifFvOZplZPU5aCjW/JOWw8dkULW+wsJgvmM
+bgolbbPA0ZA9E9lYB0Qe/tMv8tiwjGkH8phE95GcpjQ8BQ+hJsW/abifBKfgm2CY
+LyGbiASSRc2HDXLf7+WWD2tTE+oJMU5i3f7LVD1SEZDe/acPuDYSNGwUo39LIshz
+lKkc+Op+5D6OWAo05PNn1GZSi/faDfCwJyGy9lXYlx5Y1zXe+W/NitSSW/PvJ8HL
+Zpqqd9TC6Q+ybaBPBOflENcbiavkPFzhSe3irt3T20pmeoC1TAUQqFE4oH8zvJOi
+xYh7DHfPvT/gg8AWyER4v1u3LEfxu4t3aUmx4ua3JHI9RauziAbBn6FhL+DFasMO
+LSZpFd2oLafcCo8U3Iu+jZzTdGjSgFlwn3+rffIY8MbMXHpFju4=
+=e0dB
+-----END PGP SIGNATURE-----
