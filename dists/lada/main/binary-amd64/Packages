@@ -62,12 +62,12 @@ Package: volga-ui
 Version: 1.0-beta2
 Architecture: all
 Maintainer: VolgaOS Team <volgaos@example.com>
-Depends: wayfire, waybar, wofi, swaybg, mako-notifier, brightnessctl, wl-clipboard, fonts-inter, fonts-dejavu-core
+Depends: labwc, waybar, wofi, swaybg, mako-notifier, brightnessctl, wl-clipboard, fonts-inter, fonts-dejavu-core
 Filename: pool/lada/volga-ui_1.0-beta2_all.deb
-Size: 2580290
-MD5sum: 281d194274910862c49b2d55b4cc832c
-SHA1: 0bc710651637993acdb8522bb0b05d4ffd2e7577
-SHA256: 78ff3f63a76ad422a0e102c178658167acf309675ba991c983c0fc917f5516cb
+Size: 2580296
+MD5sum: 2360042cfc5551ca9c80f1b0dc10e204
+SHA1: 904f2864e75c847b111aff1635c3388e02853fc4
+SHA256: de456bccd22c981ff5e7ae2230262ca1e57a454d3018ec9833a6266edc377f26
 Section: x11
 Priority: optional
 Description: Volga UI desktop environment for VolgaOS
