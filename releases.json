@@ -12,18 +12,6 @@
     ]
   },
   {
-    "id": "volga-ui-1.0-beta2",
-    "name": "volga-ui",
-    "version": "1.0-beta2",
-    "codename": "lada",
-    "date": "2026-12-28",
-    "channel": "lada",
-    "notes": "Published via publish-update.sh --release",
-    "packages": [
-      "volga-ui"
-    ]
-  },
-  {
     "id": "vterminal-0.1.0",
     "name": "vterminal",
     "version": "0.1.0",
@@ -93,6 +81,18 @@
     "notes": "Published via publish-update.sh --release",
     "packages": [
       "volzhskiy-ota"
+    ]
+  },
+  {
+    "id": "volga-ui-1.0-beta2",
+    "name": "volga-ui",
+    "version": "1.0-beta2",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-ui"
     ]
   }
 ]
