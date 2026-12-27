@@ -94,5 +94,17 @@
     "packages": [
       "volga-ui"
     ]
+  },
+  {
+    "id": "volga-ui-1.0-beta3",
+    "name": "volga-ui",
+    "version": "1.0-beta3",
+    "codename": "lada",
+    "date": "2026-12-28",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-ui"
+    ]
   }
 ]

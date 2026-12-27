@@ -59,19 +59,19 @@ Description: volga-settings for VolgaOS
  Native VolgaOS application in Volga Glass style.
 
 Package: volga-ui
-Version: 1.0-beta2
+Version: 1.0-beta3
 Architecture: all
 Maintainer: VolgaOS Team <volgaos@example.com>
-Depends: labwc, waybar, wofi, swaybg, mako-notifier, brightnessctl, wl-clipboard, fonts-inter, fonts-dejavu-core
-Filename: pool/lada/volga-ui_1.0-beta2_all.deb
-Size: 2580296
-MD5sum: 2360042cfc5551ca9c80f1b0dc10e204
-SHA1: 904f2864e75c847b111aff1635c3388e02853fc4
-SHA256: de456bccd22c981ff5e7ae2230262ca1e57a454d3018ec9833a6266edc377f26
+Depends: cosmic-desktop, cosmic-greeter, cosmic-icons, cosmic-theme-bundles, cosmic-wallpapers
+Filename: pool/lada/volga-ui_1.0-beta3_all.deb
+Size: 2580364
+MD5sum: db7c6536ced7f94e9db49745b0b2105d
+SHA1: 9dbf654657ad6e6536647081ea12e973ee538e2c
+SHA256: 98bbd5ab0533ec7cc9b9c51a2bb3bfd4ee612a6215d39fe04ece5d0961f40772
 Section: x11
 Priority: optional
 Description: Volga UI desktop environment for VolgaOS
- Volga Glass themes, configs, Plymouth, wallpapers.
+ Volga Glass themes, configs, Plymouth, wallpapers, COSMIC integration.
 
 Package: volzhskiy-ota
 Version: 0.1.0
