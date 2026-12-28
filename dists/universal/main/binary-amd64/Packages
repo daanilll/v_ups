@@ -1,0 +1,90 @@
+Package: volga-files
+Version: 0.1.1
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1
+Filename: pool/universal/volga-files_0.1.1_amd64.deb
+Size: 241938
+MD5sum: cc52f80bf21c0668fbc9d0097be4b461
+SHA1: 65f57f7fc64993452206801a6a18a73e19c56bfb
+SHA256: 39def59d5b77a6ad03562741c617256cac33b4374dbbe5158a29660cd8c704d5
+Section: x11
+Priority: optional
+Description: volga-files for VolgaOS
+ Native VolgaOS application.
+
+Package: volga-monitor
+Version: 0.1.1
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1
+Filename: pool/universal/volga-monitor_0.1.1_amd64.deb
+Size: 266118
+MD5sum: 021f72e0fe235f3b762604359a0e5a44
+SHA1: 0e1389a412af9efbbfedbc2f7c826494ee1cd06a
+SHA256: 8375553f5eda6367c98bb5a7c5d7d731b5df4fa500fce6df8de9287bc0487c97
+Section: x11
+Priority: optional
+Description: volga-monitor for VolgaOS
+ Native VolgaOS application.
+
+Package: volga-notes
+Version: 0.1.1
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1
+Filename: pool/universal/volga-notes_0.1.1_amd64.deb
+Size: 212166
+MD5sum: aa46f1f6b6592b8e2e32edb3117a3ff9
+SHA1: d70a265e8aef6d7561d5cfbf8f00e72e0c9f348d
+SHA256: 483c75d855c65f7488c1a324e0600e383162f1fe0d61a84466fbbee1db187526
+Section: x11
+Priority: optional
+Description: volga-notes for VolgaOS
+ Native VolgaOS application.
+
+Package: volga-settings
+Version: 0.1.1
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/universal/volga-settings_0.1.1_amd64.deb
+Size: 254456
+MD5sum: 71aad2bc38dec831039981cd72d6db44
+SHA1: 55cd693a376ddcf6400cd2aef11d77ed7d46b977
+SHA256: ccdb2ca2029e274f56c52dbca3444676ac02f434dc62d486ca0ee1e4205de04e
+Section: x11
+Priority: optional
+Description: volga-settings for VolgaOS
+ Native VolgaOS application.
+
+Package: volzhskiy-ota
+Version: 0.1.1
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1
+Filename: pool/universal/volzhskiy-ota_0.1.1_amd64.deb
+Size: 226426
+MD5sum: e137f2b2b5fbe1dd742104709fc23393
+SHA1: a7595d07c9d758fb631d05b39b8093220c98269d
+SHA256: 0d0c0d8562da9469c4a074dbf37f9ce899d88483ddde4c3068c5a02f1dcb0fed
+Section: x11
+Priority: optional
+Description: volzhskiy-ota for VolgaOS
+ Native VolgaOS application.
+
+Package: vterminal
+Version: 0.1.1
+Architecture: amd64
+Maintainer: VolgaOS Team <volgaos@example.com>
+Depends: libc6, libgtk-4-1, libvte-2.91-gtk4-0
+Filename: pool/universal/vterminal_0.1.1_amd64.deb
+Size: 206166
+MD5sum: a4910c0587b54422989db7c13e74bf1d
+SHA1: 56873aff2cbfdc9ff15b61a1ce3a2752f0ba3fca
+SHA256: a26e880c3c2a879d9135c8a5310e1d7bc4878f7abc4633d48a64abfe561068c9
+Section: x11
+Priority: optional
+Description: vterminal for VolgaOS
+ Native VolgaOS application.
+

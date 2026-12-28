@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "volga-files-0.1.1",
+    "name": "volga-files",
+    "version": "0.1.1",
+    "channel": "universal",
+    "date": "2026-12-28",
+    "description": "Published via publish-update.sh --patch",
+    "package": "volga-files"
+  },
+  {
+    "id": "volga-monitor-0.1.1",
+    "name": "volga-monitor",
+    "version": "0.1.1",
+    "channel": "universal",
+    "date": "2026-12-28",
+    "description": "Published via publish-update.sh --patch",
+    "package": "volga-monitor"
+  },
+  {
+    "id": "volga-notes-0.1.1",
+    "name": "volga-notes",
+    "version": "0.1.1",
+    "channel": "universal",
+    "date": "2026-12-28",
+    "description": "Published via publish-update.sh --patch",
+    "package": "volga-notes"
+  },
+  {
+    "id": "volga-settings-0.1.1",
+    "name": "volga-settings",
+    "version": "0.1.1",
+    "channel": "universal",
+    "date": "2026-12-28",
+    "description": "Published via publish-update.sh --patch",
+    "package": "volga-settings"
+  },
+  {
+    "id": "volzhskiy-ota-0.1.1",
+    "name": "volzhskiy-ota",
+    "version": "0.1.1",
+    "channel": "universal",
+    "date": "2026-12-28",
+    "description": "Published via publish-update.sh --patch",
+    "package": "volzhskiy-ota"
+  },
+  {
+    "id": "vterminal-0.1.1",
+    "name": "vterminal",
+    "version": "0.1.1",
+    "channel": "universal",
+    "date": "2026-12-28",
+    "description": "Published via publish-update.sh --patch",
+    "package": "vterminal"
+  }
+]
