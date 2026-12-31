@@ -85,15 +85,15 @@ Priority: optional
 Description: VolgaOS volga-notes application
 
 Package: volga-settings
-Version: 0.2.2
+Version: 0.2.3
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/universal/volga-settings_0.2.2_amd64.deb
-Size: 317016
-MD5sum: d3f9743439bd7a68e3ccde4bc691052f
-SHA1: 910286aff929dbf5051c6d4962ba8a269dcba77a
-SHA256: 20618bb5b67dd1dd2fea5ad98c7bbe00c2a670a8e1224bbc958a2fd8b7da822d
+Filename: pool/universal/volga-settings_0.2.3_amd64.deb
+Size: 316800
+MD5sum: 14dd2dea3cbdda3892a4031ec3eb2c07
+SHA1: 641908bd9afb0eab47788af851847cf18ec10611
+SHA256: 7a0deb4332fb875585c574bab2e887a1aa50da76ae5ebd4c012ff4854fa864c0
 Section: utils
 Priority: optional
 Description: VolgaOS volga-settings application
