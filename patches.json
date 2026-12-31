@@ -88,5 +88,14 @@
     "date": "2026-12-31",
     "description": "Published via publish-update.sh --patch",
     "package": "vterminal"
+  },
+  {
+    "id": "volzhskiy-ota-0.3.0",
+    "name": "volzhskiy-ota",
+    "version": "0.3.0",
+    "channel": "universal",
+    "date": "2026-12-31",
+    "description": "Published via publish-update.sh --patch",
+    "package": "volzhskiy-ota"
   }
 ]
