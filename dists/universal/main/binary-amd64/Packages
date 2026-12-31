@@ -1,13 +1,13 @@
 Package: sura-shell
-Version: 1.0.6
+Version: 1.0.9
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/universal/sura-shell_1.0.6_amd64.deb
-Size: 413806
-MD5sum: 0ee2f044623fa315b4419a28a30eb4c1
-SHA1: bafa81a2fe6423642d8e4cea3f38f7c8af0b06bd
-SHA256: 2de6a38e2c83430bbc1d9c91c5a129b448364165b11390e4f1f6ff0c9d9f2127
+Filename: pool/universal/sura-shell_1.0.9_amd64.deb
+Size: 413906
+MD5sum: 976a009ca9ed86c7c8113e0d8ca32004
+SHA1: 062121cf14237efc8e77b74b0e613817d9da5735
+SHA256: 47f2b92246994cc468d8f300bd22978afe18916ad3276d3105cd8542548b5a58
 Section: utils
 Priority: optional
 Description: VolgaOS sura-shell component

@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: universal
 Components: main
-Date: Thu, 31 Dec 2026 15:31:21 +0000
+Date: Thu, 31 Dec 2026 15:51:29 +0000
 Label: VolgaOS
 Origin: VolgaOS
 Suite: universal
 MD5Sum:
- 0bcfe9959a768063f06564b043ddc4cd              144 Release
- 971df16ad25f4bbf64b92d0e72c8965b             4103 main/binary-amd64/Packages
- 263be0dd581dd6a3608cb3f96b674d38             1427 main/binary-amd64/Packages.gz
+ 275616c214eb1c3acc49a49126656aaf              144 Release
+ c314cc00821d55105b410784c03f3255             4103 main/binary-amd64/Packages
+ 97daa0d409f4e568fd5b7bf95bae423c             1423 main/binary-amd64/Packages.gz
 SHA1:
- 3d7b6107a45d9b4872a8e0502c58c874a2505ce8              144 Release
- 421f8eb5197c4fedb3858c7d445202b5d0cde9bc             4103 main/binary-amd64/Packages
- be1476e1b5204c02726fab1cb8e06417430fa1b7             1427 main/binary-amd64/Packages.gz
+ ba4e02d9faa6fb428dc079ce2a1066648c624a2c              144 Release
+ 974f4865a1635aba368756b139b66930c8861a03             4103 main/binary-amd64/Packages
+ a3a0bb65e3d7f22c42f53e883dda93396e40513d             1423 main/binary-amd64/Packages.gz
 SHA256:
- c6dfb6a531df60df9dcf8ad4e050c1da82a489c15e21a925f08df972cba8c3d2              144 Release
- 94768ec99cf7c5636cb9aeace178e58d0e20ecbdcceaa188a381e99224007745             4103 main/binary-amd64/Packages
- fbac61e8a59fb182a4b953a9e23135da5adb2985a7d5b41d07d905e1c1551bac             1427 main/binary-amd64/Packages.gz
+ 75b0608be2b5bb8a7e0d584c4b3e85c87e8a99be8e6e961960e129d773e772d1              144 Release
+ c3cc776c1e83a5a5ea9026586fea9f1deefc16be151da37f104233c9be1d3d86             4103 main/binary-amd64/Packages
+ c7dc558d2322c2c23dcf1b9560184568d9595d996cdb7bf948a3d7491ceccc88             1423 main/binary-amd64/Packages.gz
 SHA512:
- e9b2332fed256b556d4920e27dfd4f31ba1e91f8a2d5737ae4c23e40a88e407916263076a1c12b78f500dda28bee9d4e539fcbd1fc64239bde6559a0bbc5d480              144 Release
- 6df33723cecfe291d4d6f6ad4907ea5f78335e05ffeb133ae6dbb540ab83b36729a284272d5771ebd00c79128d53823079db5af4afd9dd0e01c393800b14d86d             4103 main/binary-amd64/Packages
- a46d2fb45fc62e5a7cebccb10cdef1c822d78e04986132b5bba91113dafd2d456f6937cce648f3489a68f9abada4fb347e6bea1796ca0e6bfd164e617294287b             1427 main/binary-amd64/Packages.gz
+ bc5313dccae6a1b5834f3d9db66cb78782f2b4853cacb363154ea174516aa62e63660c36ca08bc851d0cc8438bae5aaeee738eaf27cdc0449b0fc6df8ad5243e              144 Release
+ 973183a5fa59b115047eebb3adcbbc67b6e53ab129436acc77f7f9293d95f69ced56324dfcd40b80f470f1841a7a4b5a0f672701b44f690865d325ad76b214df             4103 main/binary-amd64/Packages
+ f6b4c412dd8dba7bc0be16db951927826e6abe932cffc9b1041658647ae50f2548eae84aa91a7c0bcb0b08daacd57f16f08e2ab2d5f2363b614d0ba701aa0b33             1423 main/binary-amd64/Packages.gz
