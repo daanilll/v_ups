@@ -5,8 +5,9 @@
     "version": "0.1.1",
     "channel": "universal",
     "date": "2026-12-28",
-    "description": "Published via publish-update.sh --patch",
-    "package": "volga-files"
+    "description": "Стандартное обновление: исправления в файловом менеджере",
+    "package": "volga-files",
+    "level": 2
   },
   {
     "id": "volga-monitor-0.1.1",
@@ -14,8 +15,9 @@
     "version": "0.1.1",
     "channel": "universal",
     "date": "2026-12-28",
-    "description": "Published via publish-update.sh --patch",
-    "package": "volga-monitor"
+    "description": "Обычное обновление монитора системы",
+    "package": "volga-monitor",
+    "level": 1
   },
   {
     "id": "volga-notes-0.1.1",
@@ -23,8 +25,9 @@
     "version": "0.1.1",
     "channel": "universal",
     "date": "2026-12-28",
-    "description": "Published via publish-update.sh --patch",
-    "package": "volga-notes"
+    "description": "Обычное обновление заметок",
+    "package": "volga-notes",
+    "level": 1
   },
   {
     "id": "volga-settings-0.1.1",
@@ -32,8 +35,9 @@
     "version": "0.1.1",
     "channel": "universal",
     "date": "2026-12-28",
-    "description": "Published via publish-update.sh --patch",
-    "package": "volga-settings"
+    "description": "Стандартное обновление настроек системы",
+    "package": "volga-settings",
+    "level": 2
   },
   {
     "id": "volzhskiy-ota-0.1.1",
@@ -41,8 +45,9 @@
     "version": "0.1.1",
     "channel": "universal",
     "date": "2026-12-28",
-    "description": "Published via publish-update.sh --patch",
-    "package": "volzhskiy-ota"
+    "description": "Стандартное обновление клиента OTA",
+    "package": "volzhskiy-ota",
+    "level": 2
   },
   {
     "id": "vterminal-0.1.1",
@@ -50,8 +55,9 @@
     "version": "0.1.1",
     "channel": "universal",
     "date": "2026-12-28",
-    "description": "Published via publish-update.sh --patch",
-    "package": "vterminal"
+    "description": "Обычное обновление терминала",
+    "package": "vterminal",
+    "level": 1
   },
   {
     "id": "sura-wm-1.0.0",
@@ -59,8 +65,9 @@
     "version": "1.0.0",
     "channel": "universal",
     "date": "2026-12-31",
-    "description": "Published via publish-update.sh --patch",
-    "package": "sura-wm"
+    "description": "Не совсем важно: полировка заголовков окон Sura WM",
+    "package": "sura-wm",
+    "level": 3
   },
   {
     "id": "sura-ui-1.0.0",
@@ -68,8 +75,9 @@
     "version": "1.0.0",
     "channel": "universal",
     "date": "2026-12-31",
-    "description": "Published via publish-update.sh --patch",
-    "package": "sura-ui"
+    "description": "Не совсем важно: обновление темы и интерфейса Sura UI",
+    "package": "sura-ui",
+    "level": 3
   },
   {
     "id": "sura-shell-1.0.0",
@@ -77,8 +85,9 @@
     "version": "1.0.0",
     "channel": "universal",
     "date": "2026-12-31",
-    "description": "Published via publish-update.sh --patch",
-    "package": "sura-shell"
+    "description": "Не совсем важно: выравнивание панели и дока Sura UI",
+    "package": "sura-shell",
+    "level": 3
   },
   {
     "id": "vterminal-0.2.0",
@@ -86,8 +95,9 @@
     "version": "0.2.0",
     "channel": "universal",
     "date": "2026-12-31",
-    "description": "Published via publish-update.sh --patch",
-    "package": "vterminal"
+    "description": "Не совсем важно: обновление вкладок и заголовка VTerminal",
+    "package": "vterminal",
+    "level": 3
   },
   {
     "id": "volzhskiy-ota-0.3.0",
@@ -95,7 +105,8 @@
     "version": "0.3.0",
     "channel": "universal",
     "date": "2026-12-31",
-    "description": "Published via publish-update.sh --patch",
-    "package": "volzhskiy-ota"
+    "description": "Важно: уровни важности патчей и автоматическая установка",
+    "package": "volzhskiy-ota",
+    "level": 4
   }
 ]
