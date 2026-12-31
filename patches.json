@@ -323,5 +323,14 @@
     "date": "2027-01-01",
     "description": "Published via publish-update.sh --patch",
     "package": "sura-shell"
+  },
+  {
+    "id": "sura-shell-2.0.1",
+    "name": "sura-shell",
+    "version": "2.0.1",
+    "channel": "universal",
+    "date": "2027-01-01",
+    "description": "Published via publish-update.sh --patch",
+    "package": "sura-shell"
   }
 ]

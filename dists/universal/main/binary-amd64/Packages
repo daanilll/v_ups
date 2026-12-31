@@ -1,13 +1,13 @@
 Package: sura-shell
-Version: 2.0.0
+Version: 2.0.1
 Architecture: amd64
 Maintainer: VolgaOS <volgaos@example.com>
-Depends: libqt6core6, libqt6gui6, libqt6widgets6, libqt6quick6, libqt6qml6, libqt6svg6, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, libx11-6
-Filename: pool/universal/sura-shell_2.0.0_amd64.deb
-Size: 66766
-MD5sum: 086d10bfadc881567f7758b18d5c5c09
-SHA1: d7cd45706e2b86104265f1e31a5f36fd3d991b62
-SHA256: 3c1ed8bab82429eb659f88ebe397cd35609c7fc434fa2f8138d7ec7d07b97eb2
+Depends: libqt6core6, libqt6gui6, libqt6widgets6, libqt6quick6, libqt6qml6, libqt6svg6, libxcb-cursor0, libx11-6, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Filename: pool/universal/sura-shell_2.0.1_amd64.deb
+Size: 71288
+MD5sum: ceb18fd10c0e089e0fd7f96a11b9ca9f
+SHA1: fb0be3f50bbeaecd04185e69945e4d183201d60c
+SHA256: b90e9fff6dfcc2db283c0ad88dc5a7f0f0ab831ed7d1dd25227232bd181e5c64
 Section: x11
 Priority: optional
 Description: Sura desktop shell (C++/Qt6/QML)
