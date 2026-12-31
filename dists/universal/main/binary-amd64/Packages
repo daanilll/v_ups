@@ -71,19 +71,18 @@ Description: volga-monitor for VolgaOS
  Native VolgaOS application.
 
 Package: volga-notes
-Version: 0.1.1
+Version: 0.2.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
-Depends: libc6, libgtk-4-1
-Filename: pool/universal/volga-notes_0.1.1_amd64.deb
-Size: 212166
-MD5sum: aa46f1f6b6592b8e2e32edb3117a3ff9
-SHA1: d70a265e8aef6d7561d5cfbf8f00e72e0c9f348d
-SHA256: 483c75d855c65f7488c1a324e0600e383162f1fe0d61a84466fbbee1db187526
-Section: x11
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/universal/volga-notes_0.2.0_amd64.deb
+Size: 247472
+MD5sum: 5656464a6ebd451bcc1c151bfd399d5b
+SHA1: 0f91006e5d237d39313febc87d8386228bb7eafe
+SHA256: b656aefb1df8d0e4758a1847ce7124963b45120852bbc1355e50a529e9be3776
+Section: utils
 Priority: optional
-Description: volga-notes for VolgaOS
- Native VolgaOS application.
+Description: VolgaOS volga-notes application
 
 Package: volga-settings
 Version: 0.1.1
