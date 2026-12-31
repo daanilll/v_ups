@@ -4,10 +4,10 @@ Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
 Filename: pool/universal/sura-shell_1.0.0_amd64.deb
-Size: 386752
-MD5sum: 295f5fa506886a2b601fc5f566a90856
-SHA1: 02d2456a576a057fff22412f27f34d8f592b022f
-SHA256: 6a6635248838ec9e2ede3e86fd0b15c9970dce8dfc8c4966ad32cb438c1855d8
+Size: 387072
+MD5sum: 6a2ed17c5ee8e629fad551b9209894ae
+SHA1: 118ddfb15c8628a62325422343700fbee2b9bddf
+SHA256: ec45c1ab92a71ae6ace5da3f6aa446a2a0deab42c91fad1f9be396a68a0157f6
 Section: utils
 Priority: optional
 Description: VolgaOS sura-shell component
@@ -116,17 +116,16 @@ Description: volzhskiy-ota for VolgaOS
  Native VolgaOS application.
 
 Package: vterminal
-Version: 0.1.1
+Version: 0.2.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
-Depends: libc6, libgtk-4-1, libvte-2.91-gtk4-0
-Filename: pool/universal/vterminal_0.1.1_amd64.deb
-Size: 206166
-MD5sum: a4910c0587b54422989db7c13e74bf1d
-SHA1: 56873aff2cbfdc9ff15b61a1ce3a2752f0ba3fca
-SHA256: a26e880c3c2a879d9135c8a5310e1d7bc4878f7abc4633d48a64abfe561068c9
-Section: x11
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: libc6, libgtk-4-1, libadwaita-1-0, libvte-2.91-gtk4-0
+Filename: pool/universal/vterminal_0.2.0_amd64.deb
+Size: 229330
+MD5sum: 9a59df300ec4a50ac23196c5e4cee6df
+SHA1: b740c5e861866a6a2db63e6e1be408f8ff68307f
+SHA256: ba6da30b69ff59720054b6fab0ba812ddb3ff8dae84b46034777316c386b13b3
+Section: utils
 Priority: optional
-Description: vterminal for VolgaOS
- Native VolgaOS application.
+Description: VolgaOS vterminal application
 

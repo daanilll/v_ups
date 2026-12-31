@@ -63,6 +63,15 @@
     "package": "sura-wm"
   },
   {
+    "id": "sura-ui-1.0.0",
+    "name": "sura-ui",
+    "version": "1.0.0",
+    "channel": "universal",
+    "date": "2026-12-31",
+    "description": "Published via publish-update.sh --patch",
+    "package": "sura-ui"
+  },
+  {
     "id": "sura-shell-1.0.0",
     "name": "sura-shell",
     "version": "1.0.0",
@@ -72,12 +81,12 @@
     "package": "sura-shell"
   },
   {
-    "id": "sura-ui-1.0.0",
-    "name": "sura-ui",
-    "version": "1.0.0",
+    "id": "vterminal-0.2.0",
+    "name": "vterminal",
+    "version": "0.2.0",
     "channel": "universal",
     "date": "2026-12-31",
     "description": "Published via publish-update.sh --patch",
-    "package": "sura-ui"
+    "package": "vterminal"
   }
 ]
