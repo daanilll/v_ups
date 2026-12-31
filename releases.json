@@ -192,18 +192,6 @@
     ]
   },
   {
-    "id": "sura-shell-1.0.0",
-    "name": "sura-shell",
-    "version": "1.0.0",
-    "codename": "lada",
-    "date": "2027-01-01",
-    "channel": "lada",
-    "notes": "Published via publish-update.sh --release",
-    "packages": [
-      "sura-shell"
-    ]
-  },
-  {
     "id": "sura-wm-1.0.0",
     "name": "sura-wm",
     "version": "1.0.0",
@@ -219,6 +207,18 @@
     "id": "sura-shell-1.0.1",
     "name": "sura-shell",
     "version": "1.0.1",
+    "codename": "lada",
+    "date": "2027-01-01",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "sura-shell"
+    ]
+  },
+  {
+    "id": "sura-shell-1.0.0",
+    "name": "sura-shell",
+    "version": "1.0.0",
     "codename": "lada",
     "date": "2027-01-01",
     "channel": "lada",
