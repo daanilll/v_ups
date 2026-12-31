@@ -27,18 +27,19 @@ Priority: optional
 Description: VolgaOS sura-ui component
 
 Package: sura-wm
-Version: 1.0.5
+Version: 2.0.0
 Architecture: amd64
-Maintainer: VolgaOS Team <team@volgaos.local>
-Depends: libc6, libx11-6, libcairo2, libpango-1.0-0
-Filename: pool/universal/sura-wm_1.0.5_amd64.deb
-Size: 320090
-MD5sum: c00bdfe30d78b81f948f4ca9d6c91225
-SHA1: b66223d06ccf5c2f8c07e5760e8da95e13cc8e79
-SHA256: 94d8f96fecdcbf1f26a988cd7ce3b9649e61ba1e1907eef0529c025a286ee651
-Section: utils
+Maintainer: VolgaOS <volgaos@example.com>
+Depends: libqt6core6, libqt6gui6, libqt6widgets6, libx11-6, libxcb1, libxcb-icccm4, libxcb-ewmh2
+Filename: pool/universal/sura-wm_2.0.0_amd64.deb
+Size: 32392
+MD5sum: df56468cd21e7c466b27a6b37735eb4b
+SHA1: 5a899d4b4aadfe32f2d0d60d3d9b1d4ad764a9ff
+SHA256: 94b574f6fe8683cd6076569f425f8ad9392180bb59ff8b7cdfb91c0c739feee2
+Section: x11
 Priority: optional
-Description: VolgaOS sura-wm component
+Description: Sura window manager (C++/Qt6)
+ Stage 1 migration of sura-wm to C++17 and Qt 6.
 
 Package: volga-files
 Version: 0.1.1

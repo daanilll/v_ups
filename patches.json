@@ -305,5 +305,14 @@
     "date": "2027-01-01",
     "description": "Published via publish-update.sh --patch",
     "package": "volga-settings"
+  },
+  {
+    "id": "sura-wm-2.0.0",
+    "name": "sura-wm",
+    "version": "2.0.0",
+    "channel": "universal",
+    "date": "2027-01-01",
+    "description": "Published via publish-update.sh --patch",
+    "package": "sura-wm"
   }
 ]
