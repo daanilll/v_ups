@@ -251,5 +251,23 @@
     "date": "2026-12-31",
     "description": "Published via publish-update.sh --patch",
     "package": "sura-shell"
+  },
+  {
+    "id": "sura-wm-1.0.4",
+    "name": "sura-wm",
+    "version": "1.0.4",
+    "channel": "universal",
+    "date": "2026-12-31",
+    "description": "Published via publish-update.sh --patch",
+    "package": "sura-wm"
+  },
+  {
+    "id": "sura-shell-1.1.4",
+    "name": "sura-shell",
+    "version": "1.1.4",
+    "channel": "universal",
+    "date": "2026-12-31",
+    "description": "Published via publish-update.sh --patch",
+    "package": "sura-shell"
   }
 ]
