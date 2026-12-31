@@ -101,15 +101,16 @@ Description: volga-settings for VolgaOS
  Native VolgaOS application.
 
 Package: volzhskiy-ota
-Version: 0.3.0
+Version: 0.3.1
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/universal/volzhskiy-ota_0.3.0_amd64.deb
-Size: 1237322
-MD5sum: 146b1139cded192c7e673696d2993811
-SHA1: f7ab02be48a55f0b9b883088d99ca1534abd4b64
-SHA256: 9cad4f61dc2ccf043339b6048dba3a1bb11443eac072b52f6080fd28e5212fa0
+Recommends: libnotify-bin, dunst
+Filename: pool/universal/volzhskiy-ota_0.3.1_amd64.deb
+Size: 1237866
+MD5sum: 30272422efcadebaf14c059975c400a2
+SHA1: a439655d8cd45f3b2ed253b7a2a05eafa7de831d
+SHA256: f5c94422e26eb8f639354f9ab41599fbb3c3bde8a1f7e44c73864942f8d4057e
 Section: utils
 Priority: optional
 Description: VolgaOS volzhskiy-ota application with priority-based auto-install
