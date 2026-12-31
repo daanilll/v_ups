@@ -1,3 +1,45 @@
+Package: sura-shell
+Version: 1.0.0
+Architecture: amd64
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/universal/sura-shell_1.0.0_amd64.deb
+Size: 386752
+MD5sum: 295f5fa506886a2b601fc5f566a90856
+SHA1: 02d2456a576a057fff22412f27f34d8f592b022f
+SHA256: 6a6635248838ec9e2ede3e86fd0b15c9970dce8dfc8c4966ad32cb438c1855d8
+Section: utils
+Priority: optional
+Description: VolgaOS sura-shell component
+
+Package: sura-ui
+Version: 1.0.0
+Architecture: amd64
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: sura-wm, sura-shell
+Filename: pool/universal/sura-ui_1.0.0_amd64.deb
+Size: 169232
+MD5sum: 97f25ab1a52c3d922a6389b339d7b315
+SHA1: 118246a1e7e5eaff28e52f59a17eb973a12ccaba
+SHA256: 899aeb811266987a69d6c77e56f7e985abceddc5d269ba731b1b63bf1bcbacfa
+Section: utils
+Priority: optional
+Description: VolgaOS sura-ui component
+
+Package: sura-wm
+Version: 1.0.0
+Architecture: amd64
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: libc6
+Filename: pool/universal/sura-wm_1.0.0_amd64.deb
+Size: 310920
+MD5sum: f4d440de272ea52bd8b87f6bf7b510a4
+SHA1: 471d72e43e43f73e4515c178d77c26716acaca61
+SHA256: d6af53c9e004611ffd286cbe1ea5c4e39b71ee210605346f7fe0c619f9780847
+Section: utils
+Priority: optional
+Description: VolgaOS sura-wm component
+
 Package: volga-files
 Version: 0.1.1
 Architecture: amd64
