@@ -1,62 +1,100 @@
-Package: volga-files
-Version: 0.1.0
+Package: sura-shell
+Version: 1.0.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
+Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/lada/volga-files_0.1.0_amd64.deb
-Size: 205874
-MD5sum: a009cefc4be5cfb155ed55f270c0bb56
-SHA1: b859b0714e9881f849b9af9f84dc5600afcc93d0
-SHA256: 3b3b167af55c8da28a0f570855e168c2ee922519a50ad5d97003de4c39a844aa
-Section: x11
+Filename: pool/lada/sura-shell_1.0.0_amd64.deb
+Size: 386752
+MD5sum: 295f5fa506886a2b601fc5f566a90856
+SHA1: 02d2456a576a057fff22412f27f34d8f592b022f
+SHA256: 6a6635248838ec9e2ede3e86fd0b15c9970dce8dfc8c4966ad32cb438c1855d8
+Section: utils
 Priority: optional
-Description: volga-files for VolgaOS
- Native VolgaOS application in Volga Glass style.
+Description: VolgaOS sura-shell component
+
+Package: sura-ui
+Version: 1.0.0
+Architecture: amd64
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: sura-wm, sura-shell
+Filename: pool/lada/sura-ui_1.0.0_amd64.deb
+Size: 169232
+MD5sum: 97f25ab1a52c3d922a6389b339d7b315
+SHA1: 118246a1e7e5eaff28e52f59a17eb973a12ccaba
+SHA256: 899aeb811266987a69d6c77e56f7e985abceddc5d269ba731b1b63bf1bcbacfa
+Section: utils
+Priority: optional
+Description: VolgaOS sura-ui component
+
+Package: sura-wm
+Version: 1.0.0
+Architecture: amd64
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: libc6
+Filename: pool/lada/sura-wm_1.0.0_amd64.deb
+Size: 310920
+MD5sum: f4d440de272ea52bd8b87f6bf7b510a4
+SHA1: 471d72e43e43f73e4515c178d77c26716acaca61
+SHA256: d6af53c9e004611ffd286cbe1ea5c4e39b71ee210605346f7fe0c619f9780847
+Section: utils
+Priority: optional
+Description: VolgaOS sura-wm component
+
+Package: volga-files
+Version: 0.2.0
+Architecture: amd64
+Maintainer: VolgaOS Team <team@volgaos.local>
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/lada/volga-files_0.2.0_amd64.deb
+Size: 298580
+MD5sum: a6fd914c9d34c290f239b8390611b1eb
+SHA1: 0a4b31197d0adb17b891da41eb60a8167c76d0f2
+SHA256: 429e0d509be0f609ea400f85f0c3ac435eb572ffd405b2ff87994c45ee3d6134
+Section: utils
+Priority: optional
+Description: VolgaOS volga-files application
 
 Package: volga-monitor
-Version: 0.1.0
+Version: 0.2.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
+Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/lada/volga-monitor_0.1.0_amd64.deb
-Size: 205184
-MD5sum: 36c23367fcaecb0e9f5c87f26c90439d
-SHA1: 13619a34cf376d759b3cec161c5e99f9899783be
-SHA256: dc6dd1582b43ede89bba6cb72e37e07f4c51b5616870362c5cfa9321bab238d8
-Section: x11
+Filename: pool/lada/volga-monitor_0.2.0_amd64.deb
+Size: 316060
+MD5sum: 2ea58f92c01a150ab7de35319b0cbc4b
+SHA1: 0e57591cb1a68fb4f0df33f2c7ffe5adc22f0730
+SHA256: 6f58846ff4fe1591130f3ae0e736fdd0b9fa54b314d7e074ede7540c7c91e8b1
+Section: utils
 Priority: optional
-Description: volga-monitor for VolgaOS
- Native VolgaOS application in Volga Glass style.
+Description: VolgaOS volga-monitor application
 
 Package: volga-notes
-Version: 0.1.0
+Version: 0.2.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
+Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/lada/volga-notes_0.1.0_amd64.deb
-Size: 205792
-MD5sum: 624e1856f31bef014fda9961fec39753
-SHA1: e0b77d49c3c8c72ed7a1079003c7725d11724075
-SHA256: d42e025cc6559f533dbb2c2424266927de06634697600c3ff0606eb907d15509
-Section: x11
+Filename: pool/lada/volga-notes_0.2.0_amd64.deb
+Size: 247472
+MD5sum: 5656464a6ebd451bcc1c151bfd399d5b
+SHA1: 0f91006e5d237d39313febc87d8386228bb7eafe
+SHA256: b656aefb1df8d0e4758a1847ce7124963b45120852bbc1355e50a529e9be3776
+Section: utils
 Priority: optional
-Description: volga-notes for VolgaOS
- Native VolgaOS application in Volga Glass style.
+Description: VolgaOS volga-notes application
 
 Package: volga-settings
-Version: 0.1.0
+Version: 0.2.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
+Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/lada/volga-settings_0.1.0_amd64.deb
-Size: 221982
-MD5sum: cb199cdf0bd9819d4728c8d8a33aeb58
-SHA1: e5ff2974894d9c84fc2ef1994cf32703a7c5828d
-SHA256: 9c6813433e0a845a0d3ad143d2bf9a1a0992668ed69bb564d79818b0764a5f91
-Section: x11
+Filename: pool/lada/volga-settings_0.2.0_amd64.deb
+Size: 305280
+MD5sum: 7502f3dca20eca56dd2269fa6eabbd14
+SHA1: e1de956c01229634fdadcfa782858a17cc1d987f
+SHA256: d68c066fa25a9fe61209d67f04e21861be764239d3f307e6496220fea22e2b4d
+Section: utils
 Priority: optional
-Description: volga-settings for VolgaOS
- Native VolgaOS application in Volga Glass style.
+Description: VolgaOS volga-settings application
 
 Package: volga-ui
 Version: 1.0-beta3
@@ -74,32 +112,30 @@ Description: Volga UI desktop environment for VolgaOS
  Volga Glass themes, configs, Plymouth, wallpapers, COSMIC integration.
 
 Package: volzhskiy-ota
-Version: 0.1.0
+Version: 0.2.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
+Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/lada/volzhskiy-ota_0.1.0_amd64.deb
-Size: 223500
-MD5sum: 0a5985e4571380ad18396d7e61f98164
-SHA1: 4d7bf13e1e28e3f33a2325305ccd9310e41f9222
-SHA256: 0bbe5532d8715d33913fbb4d26d9c8f045c1724cae08bfa2d419f87ed3f963da
-Section: x11
+Filename: pool/lada/volzhskiy-ota_0.2.0_amd64.deb
+Size: 1214480
+MD5sum: 1dfcdfc6308d80a53e87c3f7a1cea364
+SHA1: 5654399dfd7742481529be73d47f5732b2d3a818
+SHA256: 4e977197a32b9f046f5693cef5964c97926eab8e33a0b1be7fca9bd6912f74cf
+Section: utils
 Priority: optional
-Description: volzhskiy-ota for VolgaOS
- Native VolgaOS application in Volga Glass style.
+Description: VolgaOS volzhskiy-ota application
 
 Package: vterminal
-Version: 0.1.0
+Version: 0.2.0
 Architecture: amd64
-Maintainer: VolgaOS Team <volgaos@example.com>
+Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0, libvte-2.91-gtk4-0
-Filename: pool/lada/vterminal_0.1.0_amd64.deb
-Size: 202366
-MD5sum: b710f7d24e77291837bceff24e80ac34
-SHA1: 3cdc51f1a163d819002a35e6bdef2383d33e045a
-SHA256: 1c142e08dba1e2b8ae080560497603db76654c50a1f1b7663d51bf8023689a58
-Section: x11
+Filename: pool/lada/vterminal_0.2.0_amd64.deb
+Size: 229472
+MD5sum: e44c8e30cd9e09f0d2b0a582dbcc321c
+SHA1: e8b744ba8b29d640c5893b67de29f95606bee396
+SHA256: 557d856b8bd21f71a8dbdf1dff176d94366920cbf234857fe58101090510e2c6
+Section: utils
 Priority: optional
-Description: vterminal for VolgaOS
- Native VolgaOS application in Volga Glass style.
+Description: VolgaOS vterminal application
 

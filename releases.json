@@ -106,5 +106,113 @@
     "packages": [
       "volga-ui"
     ]
+  },
+  {
+    "id": "sura-wm-1.0.0",
+    "name": "sura-wm",
+    "version": "1.0.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "sura-wm"
+    ]
+  },
+  {
+    "id": "sura-shell-1.0.0",
+    "name": "sura-shell",
+    "version": "1.0.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "sura-shell"
+    ]
+  },
+  {
+    "id": "sura-ui-1.0.0",
+    "name": "sura-ui",
+    "version": "1.0.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "sura-ui"
+    ]
+  },
+  {
+    "id": "vterminal-0.2.0",
+    "name": "vterminal",
+    "version": "0.2.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "vterminal"
+    ]
+  },
+  {
+    "id": "volga-files-0.2.0",
+    "name": "volga-files",
+    "version": "0.2.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-files"
+    ]
+  },
+  {
+    "id": "volga-settings-0.2.0",
+    "name": "volga-settings",
+    "version": "0.2.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-settings"
+    ]
+  },
+  {
+    "id": "volga-monitor-0.2.0",
+    "name": "volga-monitor",
+    "version": "0.2.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-monitor"
+    ]
+  },
+  {
+    "id": "volga-notes-0.2.0",
+    "name": "volga-notes",
+    "version": "0.2.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volga-notes"
+    ]
+  },
+  {
+    "id": "volzhskiy-ota-0.2.0",
+    "name": "volzhskiy-ota",
+    "version": "0.2.0",
+    "codename": "lada",
+    "date": "2026-12-31",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "volzhskiy-ota"
+    ]
   }
 ]
