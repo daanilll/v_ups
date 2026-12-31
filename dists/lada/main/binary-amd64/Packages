@@ -1,16 +1,17 @@
 Package: sura-shell
 Version: 1.0.0
 Architecture: amd64
-Maintainer: VolgaOS Team <team@volgaos.local>
-Depends: libc6, libgtk-4-1, libadwaita-1-0
+Maintainer: VolgaOS <volgaos@example.com>
+Depends: libqt6core6, libqt6gui6, libqt6widgets6, libqt6quick6, libqt6qml6, libqt6svg6, libxcb-cursor0, libx11-6, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
 Filename: pool/lada/sura-shell_1.0.0_amd64.deb
-Size: 386752
-MD5sum: 295f5fa506886a2b601fc5f566a90856
-SHA1: 02d2456a576a057fff22412f27f34d8f592b022f
-SHA256: 6a6635248838ec9e2ede3e86fd0b15c9970dce8dfc8c4966ad32cb438c1855d8
-Section: utils
+Size: 74260
+MD5sum: e7fe6d41a8d51df66ec6319e4f9d0e37
+SHA1: 814e044b4e5bb127bb01e62fd7bac7a205116d1d
+SHA256: 38ff11fd1f667c9f35243cc2f1d85b3c7ee2bafbe5f9b0faa0f0a889cf519289
+Section: x11
 Priority: optional
-Description: VolgaOS sura-shell component
+Description: Sura desktop shell (C++/Qt6/QML)
+ Sura Orbit UI.
 
 Package: sura-ui
 Version: 1.0.0
@@ -29,16 +30,17 @@ Description: VolgaOS sura-ui component
 Package: sura-wm
 Version: 1.0.0
 Architecture: amd64
-Maintainer: VolgaOS Team <team@volgaos.local>
-Depends: libc6
+Maintainer: VolgaOS <volgaos@example.com>
+Depends: libqt6core6, libqt6gui6, libqt6widgets6, libx11-6, libxcb1, libxcb-icccm4, libxcb-ewmh2
 Filename: pool/lada/sura-wm_1.0.0_amd64.deb
-Size: 310920
-MD5sum: f4d440de272ea52bd8b87f6bf7b510a4
-SHA1: 471d72e43e43f73e4515c178d77c26716acaca61
-SHA256: d6af53c9e004611ffd286cbe1ea5c4e39b71ee210605346f7fe0c619f9780847
-Section: utils
+Size: 32526
+MD5sum: 696beefbccfdf5b06b44d13ec6befa5a
+SHA1: cc9a388445a6413b1487543f8bc62510ed66c10b
+SHA256: a289eef3ccbc8464e3b533ea51b5c5771dfddc44845005ce95e2e2a5deb4c958
+Section: x11
 Priority: optional
-Description: VolgaOS sura-wm component
+Description: Sura window manager (C++/Qt6)
+ Sura Orbit WM.
 
 Package: volga-files
 Version: 0.2.0

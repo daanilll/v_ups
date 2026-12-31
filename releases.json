@@ -108,30 +108,6 @@
     ]
   },
   {
-    "id": "sura-wm-1.0.0",
-    "name": "sura-wm",
-    "version": "1.0.0",
-    "codename": "lada",
-    "date": "2026-12-31",
-    "channel": "lada",
-    "notes": "Published via publish-update.sh --release",
-    "packages": [
-      "sura-wm"
-    ]
-  },
-  {
-    "id": "sura-shell-1.0.0",
-    "name": "sura-shell",
-    "version": "1.0.0",
-    "codename": "lada",
-    "date": "2026-12-31",
-    "channel": "lada",
-    "notes": "Published via publish-update.sh --release",
-    "packages": [
-      "sura-shell"
-    ]
-  },
-  {
     "id": "sura-ui-1.0.0",
     "name": "sura-ui",
     "version": "1.0.0",
@@ -213,6 +189,30 @@
     "notes": "Published via publish-update.sh --release",
     "packages": [
       "volzhskiy-ota"
+    ]
+  },
+  {
+    "id": "sura-shell-1.0.0",
+    "name": "sura-shell",
+    "version": "1.0.0",
+    "codename": "lada",
+    "date": "2027-01-01",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "sura-shell"
+    ]
+  },
+  {
+    "id": "sura-wm-1.0.0",
+    "name": "sura-wm",
+    "version": "1.0.0",
+    "codename": "lada",
+    "date": "2027-01-01",
+    "channel": "lada",
+    "notes": "Published via publish-update.sh --release",
+    "packages": [
+      "sura-wm"
     ]
   }
 ]
