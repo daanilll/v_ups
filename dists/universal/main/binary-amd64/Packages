@@ -1,13 +1,13 @@
 Package: sura-shell
-Version: 1.1.0
+Version: 1.1.1
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/universal/sura-shell_1.1.0_amd64.deb
-Size: 427324
-MD5sum: 0b36ac3ef6a7c90f53d5c7e7c67025f5
-SHA1: cb87dcc5cfe21e1efed353fcc3fce30fd57851a7
-SHA256: e540ec16872e9a35cc5448fcfefa929ecef5c08cfa930a9344335445fb1236e7
+Filename: pool/universal/sura-shell_1.1.1_amd64.deb
+Size: 429254
+MD5sum: 15b9c581e3b814b787d5546abc438435
+SHA1: 244345e6a10c1983c2045262a5a3e63d26c5d3c0
+SHA256: 20b3db89f665762dce9fb4ac92242737f4f7e27326fb233e0c6d1a41625b0441
 Section: utils
 Priority: optional
 Description: VolgaOS sura-shell component
@@ -27,15 +27,15 @@ Priority: optional
 Description: VolgaOS sura-ui component
 
 Package: sura-wm
-Version: 1.0.2
+Version: 1.0.3
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
-Depends: libc6
-Filename: pool/universal/sura-wm_1.0.2_amd64.deb
-Size: 311270
-MD5sum: 824dc2ac84a530aeb153872883334e79
-SHA1: c3c6d7499b86b63dd2af8329dfae111ec3cb173d
-SHA256: 4a96bdbcc965ebdb45c5e93f08f04c2dd036a68c3edf861afafaf53f748ca663
+Depends: libc6, libgtk-4-1, libadwaita-1-0
+Filename: pool/universal/sura-wm_1.0.3_amd64.deb
+Size: 311182
+MD5sum: 394c4d76135836581fd6d045e66a3f18
+SHA1: b50c8cceedb12cb4c3d976599694d43fbdae7949
+SHA256: 3ec2388bcaa6109c2807e132b321545c5c329035b1ce107747096c6fbcb692e5
 Section: utils
 Priority: optional
 Description: VolgaOS sura-wm component
@@ -85,18 +85,18 @@ Priority: optional
 Description: VolgaOS volga-notes application
 
 Package: volga-settings
-Version: 0.3.0
+Version: 0.3.1
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/universal/volga-settings_0.3.0_amd64.deb
-Size: 350138
-MD5sum: 448884394052eb092a3aa12dce93c358
-SHA1: 0e38685311b28163a8137b6dd3b4de8221de8896
-SHA256: 0f80b3e1f1eb638b114c10dbb6121aabdf8306fd72eb5839681ebe16674c3ce9
+Filename: pool/universal/volga-settings_0.3.1_amd64.deb
+Size: 348496
+MD5sum: 1f41c9df3aa7b22246bdd05236ac458c
+SHA1: 51d697345b337e3885a1bb9aaf08899ecec33b1b
+SHA256: d840ad71c9db8dde6d0cb9e519e5eb4d2c74a11b39526937ef77eb4e3d156f31
 Section: utils
 Priority: optional
-Description: VolgaOS volga-settings application
+Description: VolgaOS settings application
 
 Package: volzhskiy-ota
 Version: 0.3.4
@@ -114,16 +114,16 @@ Priority: optional
 Description: VolgaOS volzhskiy-ota application with priority-based auto-install
 
 Package: vterminal
-Version: 0.2.0
+Version: 0.2.1
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
-Depends: libc6, libgtk-4-1, libadwaita-1-0, libvte-2.91-gtk4-0
-Filename: pool/universal/vterminal_0.2.0_amd64.deb
-Size: 229330
-MD5sum: 9a59df300ec4a50ac23196c5e4cee6df
-SHA1: b740c5e861866a6a2db63e6e1be408f8ff68307f
-SHA256: ba6da30b69ff59720054b6fab0ba812ddb3ff8dae84b46034777316c386b13b3
+Depends: libc6, libgtk-4-1, libvte-2.91-gtk4-0
+Filename: pool/universal/vterminal_0.2.1_amd64.deb
+Size: 228824
+MD5sum: c3d647840d47274d8cccbf2f8b954d24
+SHA1: 34a8d38a0126784538da334679fa3dfc7756a85a
+SHA256: 044d8b2801cd645c886ece0c24641f8f0dc8220598160491b0db800d855b58e4
 Section: utils
 Priority: optional
-Description: VolgaOS vterminal application
+Description: VolgaOS terminal emulator
 
