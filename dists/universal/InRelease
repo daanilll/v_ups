@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64
 Codename: universal
 Components: main
-Date: Thu, 31 Dec 2026 11:57:56 +0000
+Date: Thu, 31 Dec 2026 13:44:19 +0000
 Label: VolgaOS
 Origin: VolgaOS
 Suite: universal
 MD5Sum:
- 567ccab1f3e49d3d8d0134a2cb6404af              144 Release
- ab0a5079d67591784d40d88f7cab6e3e             4103 main/binary-amd64/Packages
- 9f852f5a84793850bf867c184f95610f             1409 main/binary-amd64/Packages.gz
+ 07877c9c9dd1769e6527d1d4b639e8a5              144 Release
+ 5611910907e7b588f4e01b0212b48def             4103 main/binary-amd64/Packages
+ 1327e460fa70ab43bb379cdd235af8e8             1417 main/binary-amd64/Packages.gz
 SHA1:
- d0b93c2ab85c5e0b51dcba9dc8304ff3bfccb9cf              144 Release
- e4ffb4552d5b015bd582d0de54b4500d1b3d37c9             4103 main/binary-amd64/Packages
- 33d99e1ed555f108a814e48eda3ffb7a0436fa56             1409 main/binary-amd64/Packages.gz
+ dafcfdbac49b88ae7085deab628e549c757a91f8              144 Release
+ 442bc56d4aca337fcd2151dd58e8c6b3c9718156             4103 main/binary-amd64/Packages
+ d2f679346c28ac71c65a40e0650038c78dc35583             1417 main/binary-amd64/Packages.gz
 SHA256:
- 7d2a80f4a5bbc75d21d51950044c7b8ecc0d1d1a37ca2c32b28a1ae804e3a20f              144 Release
- fe097958b6a002c324782b7c856da1c6575068d41af9df53fce3a6150da440de             4103 main/binary-amd64/Packages
- 9e03dedbafdab4d2b090110668f922d3e815d129d5bfa3bb620d64d8c47c63ef             1409 main/binary-amd64/Packages.gz
+ 0ed3d579ee662a9417fe3404e110e14af9ae6e9036ed727143467eaa2dfeb3c4              144 Release
+ b2030034f0cb51c46a25c2a4cf14166dd692f0d7c144036ca136801d02aa8f06             4103 main/binary-amd64/Packages
+ 1073a9b1a4a04cef891dacfc9f4078a602ccfd9b1b1ca149172313971b376c6e             1417 main/binary-amd64/Packages.gz
 SHA512:
- 8ec78c009f771e3c3332e99ea328866dcc5764eae5c8e1b38cc84f28ab061c744d03c9db5942c82b4ef1f739428bf4fe7bce9f9840ceafc1b77fb497e12d3172              144 Release
- 779bb5f1ddb615536ddf777db57a4c338893eddf0b27bc946d96f3c2d407a7d57f0a17fea8429315961235c6a0b9c8a561d6fd3e2d5efeeca1c5d968f6439511             4103 main/binary-amd64/Packages
- 23fc3a986079f82e72d3e2b830df864ebdb691fab3ee1b7a7aadf24462348b81bab7bed1c53a3c4c97e364712881677b26c89440ea2aea37dffcbb1518937b80             1409 main/binary-amd64/Packages.gz
+ b58d8871c6a0d491ff97f96c697f6a732ad4f4930516d0803baf83f69b20946f3de13a6d345b1583d3ac50b8894dfc60ab348cb39c251bc4e6025780a3211d1c              144 Release
+ 2e35ed287bebc7a06a563386f4dfdc530f483c67948afbdbde88e81a50c323f048319614068ac28b08757dd136a457acd1bfc5fa56045986142cc2acf1d490fc             4103 main/binary-amd64/Packages
+ 3a0e30b765fb4e4a4822f952d6fc422ae42622b6975eff82fc6b601147c25ce5574db2cff671a59cb370cffc2df4db711bc0aedebc54c742e3ff6b5389f2c68a             1417 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEElpxEib5+hvtGQr6fLeoK6O+32DIFAms2Q0QACgkQLeoK6O+3
-2DKBiw//cvtvLWGdZvuvBnh3ad947nO3zjleRIn6xa2J3ZKJX5MFJJD4z4c5AzyH
-EL7wRWlPMWElqzfSgzkZ14DSjWas3D/BOxZ/upXWyQ9pqJhgTdqGyGE2pux/SZ9b
-dVwzcRoAV9QvB6MQ3j5lkZnqc9yB04fOLWSvS0vUsXEX0P7VWKBCXaqQtp0TVaRc
-tLbzTi93arWIGTFG0RZ5USANZ3YAMBUr96l5/lf66In2HaXKmtmmpojveJrMbcWX
-fUmHNVi4jjE404qH6TFmWGtk2VyIj2dkOE0EXmu+jEF9jqQi0Uqg5JdvD65dSQ2u
-YipfntZsntGFS0V2rTLAbBqOt/oydCOnapCb1+/J+3U6+FSxryWX2LrUHBcmH3Ls
-bacCOB3Xbo24JRDwnXarKeKs1VIgl1FIQSu0f0TT7cBAYvVPV18sbonDyKuHcgCB
-MMJI4rWAHyOYvPojIGv66rZtKgoEWOwsOFckttFFbFaaps98aEmpNh6kiaARUpfI
-Cwr5h98HKnYRYS32fyQCNSXzC9KcqHv0AEw5tnamJNHjNaHmntQgqSMWiQgUhQKi
-q4plf5q1Eo2+Y8mR54A+wmymem7oFE4VoZe4p9cgTRToM/wMWf/nz2tksMie663v
-0E5ncfd+NopuZEWwRL7JgwSyk9hUwd9Fqe92V7LHFST+uHuAFQ0=
-=YR5T
+iQIzBAEBCgAdFiEElpxEib5+hvtGQr6fLeoK6O+32DIFAms2XDMACgkQLeoK6O+3
+2DIbeBAAoRjm826sigTfLtEwmUsKH1qZFw388U4SVLO5lRgxtJ4x1+oFXUJ36bP+
+JRExzcUMyzecL2G0TEBn5eADjd0IFidpQB1VKcinyvTnA8jfcBNkyFui1tkd4+8k
+UkimaC3CsVPGEXnd28ukAr6pj3IZp+0Wbg3WU2CJas+KXe+un57LD5b6PMSe7a8/
+QI5clLBecapH8ugEYMEfmp8d/1Bi7birV0fxD+U3MV2HP3oi64FGlSByrh4iXR7/
+t1ZFsvaZ0F5vkClwmxmeOn1q3Os1L7s1VoKShGAy1qJHeS7qlRvy8wNnl03KJL2g
+53xc6wprMCzdVF3jiAI9TnoG1WBR4c2Bk6D+zT8iQeisCynGjiy42cUdk4kpkYs1
+18mq41TJPi4rDuRdptTG/bekjwoA/CjJ2akfEbpqIn6fWim7/OjyW26wEXVSIwJb
+ysb0fs9yF8HlP5UgOK4fa/e0C2Ov+89NikZxmPLIvxuNGaGl0MnIKJX/Scl8wrYF
+CTWlgWmm3LeVobWawRrFGWVTDCPgZhVJmq4AAKvkfloaU+WZxDpqMUHfktFBeG6v
+M8eeUD+EHV7fKLwMksx2I/E1AwrBAHpsx950BEelWaDRBfDClrC8RTlvwb8f8PMq
+MM1Ghtho/9bQ4ffrcCRKKdC/YRydmv3ORwsfGJ5Rxc5W+NRIu/g=
+=+f5M
 -----END PGP SIGNATURE-----

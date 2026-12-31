@@ -1,13 +1,13 @@
 Package: sura-shell
-Version: 1.0.0
+Version: 1.0.1
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/universal/sura-shell_1.0.0_amd64.deb
-Size: 387072
-MD5sum: 6a2ed17c5ee8e629fad551b9209894ae
-SHA1: 118ddfb15c8628a62325422343700fbee2b9bddf
-SHA256: ec45c1ab92a71ae6ace5da3f6aa446a2a0deab42c91fad1f9be396a68a0157f6
+Filename: pool/universal/sura-shell_1.0.1_amd64.deb
+Size: 413298
+MD5sum: 8b16d41f263f5bfd1b7bd4f73c60ad15
+SHA1: 4f6e45fabcc774c5a475be5b88c7edfea388edaf
+SHA256: 585271f4e69416f811ecd0ef9e4bf60f95096be729523e11c65f30f50e3a9059
 Section: utils
 Priority: optional
 Description: VolgaOS sura-shell component
@@ -27,15 +27,15 @@ Priority: optional
 Description: VolgaOS sura-ui component
 
 Package: sura-wm
-Version: 1.0.0
+Version: 1.0.1
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6
-Filename: pool/universal/sura-wm_1.0.0_amd64.deb
-Size: 310920
-MD5sum: f4d440de272ea52bd8b87f6bf7b510a4
-SHA1: 471d72e43e43f73e4515c178d77c26716acaca61
-SHA256: d6af53c9e004611ffd286cbe1ea5c4e39b71ee210605346f7fe0c619f9780847
+Filename: pool/universal/sura-wm_1.0.1_amd64.deb
+Size: 311258
+MD5sum: 3871b6e05e51704485c9d93c5876c04d
+SHA1: 688a22015ede31f041025716dde6018d148f6105
+SHA256: 89a0f1f6751991d45999b4213b008b02f4bb03695a683999ab619ccdf82f11d4
 Section: utils
 Priority: optional
 Description: VolgaOS sura-wm component
@@ -85,15 +85,15 @@ Priority: optional
 Description: VolgaOS volga-notes application
 
 Package: volga-settings
-Version: 0.2.3
+Version: 0.3.0
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6, libgtk-4-1, libadwaita-1-0
-Filename: pool/universal/volga-settings_0.2.3_amd64.deb
-Size: 316800
-MD5sum: 14dd2dea3cbdda3892a4031ec3eb2c07
-SHA1: 641908bd9afb0eab47788af851847cf18ec10611
-SHA256: 7a0deb4332fb875585c574bab2e887a1aa50da76ae5ebd4c012ff4854fa864c0
+Filename: pool/universal/volga-settings_0.3.0_amd64.deb
+Size: 350138
+MD5sum: 448884394052eb092a3aa12dce93c358
+SHA1: 0e38685311b28163a8137b6dd3b4de8221de8896
+SHA256: 0f80b3e1f1eb638b114c10dbb6121aabdf8306fd72eb5839681ebe16674c3ce9
 Section: utils
 Priority: optional
 Description: VolgaOS volga-settings application
