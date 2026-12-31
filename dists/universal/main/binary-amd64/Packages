@@ -27,15 +27,15 @@ Priority: optional
 Description: VolgaOS sura-ui component
 
 Package: sura-wm
-Version: 1.0.1
+Version: 1.0.2
 Architecture: amd64
 Maintainer: VolgaOS Team <team@volgaos.local>
 Depends: libc6
-Filename: pool/universal/sura-wm_1.0.1_amd64.deb
-Size: 311258
-MD5sum: 3871b6e05e51704485c9d93c5876c04d
-SHA1: 688a22015ede31f041025716dde6018d148f6105
-SHA256: 89a0f1f6751991d45999b4213b008b02f4bb03695a683999ab619ccdf82f11d4
+Filename: pool/universal/sura-wm_1.0.2_amd64.deb
+Size: 311270
+MD5sum: 824dc2ac84a530aeb153872883334e79
+SHA1: c3c6d7499b86b63dd2af8329dfae111ec3cb173d
+SHA256: 4a96bdbcc965ebdb45c5e93f08f04c2dd036a68c3edf861afafaf53f748ca663
 Section: utils
 Priority: optional
 Description: VolgaOS sura-wm component
